@@ -149,7 +149,7 @@ See [docs/DATABASE.md](docs/DATABASE.md).
 ### Steps
 
 ```bash
-git clone https://github.com/<your-username>/YatriMitra.git
+git clone https://github.com/abhishekbargi07-stack/YatriMitra.git
 cd YatriMitra
 ```
 
