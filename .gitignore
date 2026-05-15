@@ -1,0 +1,65 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/gradle.xml
+.idea/compiler.xml
+.idea/misc.xml
+.idea/deploymentTargetDropDown.xml
+.idea/render.experimental.xml
+
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration (SDK path — machine-specific)
+local.properties
+
+# Captures and profiling
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystores (never commit signing secrets)
+*.jks
+*.keystore
+signing.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log and temp files
+*.log
+*.tmp
+*.swp
+*~
+
+# Room schema export (optional; enable if exportSchema = true)
+app/schemas/
+
+# Kotlin
+.kotlin/
+
+# NDK
+obj/
+
+# Google Services (if added later — use CI secrets instead)
+google-services.json
+
+# Firebase / secrets
+.env
+.env.*
+secrets.properties
